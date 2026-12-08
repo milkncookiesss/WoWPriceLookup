@@ -1,0 +1,11 @@
+# Ignore token.txt
+token.txt
+
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore Visual Studio files
+*.suo
+*.user
+*.userossc

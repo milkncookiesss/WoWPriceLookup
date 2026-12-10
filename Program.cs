@@ -1,13 +1,11 @@
-using WoWPriceLookup.DiscordBot;
-
 namespace WoWPriceLookup
 {
-    class Program
+  class Program
+  {
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            var bot = new DiscordBot();
-            bot.StartAsync().Wait();
-        }
+      var bot = new WoWPriceLookup.DiscordBot.DiscordBot();
+      bot.StartAsync().Wait();
     }
+  }
 }
